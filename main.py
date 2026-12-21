@@ -1,7 +1,6 @@
 import telebot
-from telebot import types
-
-bot= telebot.TeleBot('8245784791:AAEmNVn-PNqmWYvAsYMAZQJgeGa4vZ-wGac')
+from telebot import types 
+bot = telebot.TeleBot('YOUR_BOT_TOKEN_HERE')
 @bot.message_handler(commands=['start'])
 def start(message):
     bot.send_message(message.chat.id," سلام خوش اومدی 😊")
